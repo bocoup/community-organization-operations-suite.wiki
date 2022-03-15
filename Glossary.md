@@ -26,6 +26,8 @@ Fill me in!
 Fill me in!
 
 ## E
+### Epic
+Fill me in! (Add to definition a note on whether we're using them or not)
 
 ## F
 
@@ -74,6 +76,8 @@ Fill me in!
 ## T
 
 ## U
+### User Story Fill me in!
+(Add to definition a note on whether we're using them or not)
 
 ## V
 
