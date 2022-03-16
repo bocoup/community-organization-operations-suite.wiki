@@ -65,6 +65,9 @@ In software persist means save. Some things you do on a webpage, like maybe flip
 
 ## R
 
+### Race Condition
+Fill me in!
+
 ## S
 
 ### Social Determinants of Health
