@@ -17,6 +17,9 @@ Fill me in!
 Fill me in!
 
 ### Community Health Worker (CHW)
+A community Health Worker is a liaison between health and social services and the community to facilitate access to services and to improve the quality and cultural competence of service delivery. 
+
+### Community Tech Team (CTT)
 The Community Tech Team is a group from across Community Based Organization's to help everyone who utilize Healthy Community Hub to be successful with the software by addressing customers' needs and to transfer or share feedback to the engineers.    
 
 ## D
@@ -69,8 +72,8 @@ Fill me in!
 
 ## S
 
-### Social Determinants of Health
-Fill me in!
+### Social Determinants of Health (SDOH)
+Social determinants of health are the conditions in the environments where people are born, live, learn, work, play, worship, and age that affect a wide range of health, functioning, and quality of life outcomes and risks. 
 
 ### Sprint 
 Fill me in!
