@@ -17,12 +17,10 @@ Fill me in!
 Fill me in!
 
 ### Community Health Worker (CHW)
-The Community Tech Team is a group from across Community Based Organization's to help everyone who utilize Healthy Community Hub be successful by addressing customers need to be transfer to the engineers.  
-
-
+The Community Tech Team is a group from across Community Based Organization's to help everyone who utilize Healthy Community Hub to be successful with the software by addressing customers' needs and to transfer or share feedback to the engineers.    
 
 ## D
-
+ 
 ### Device
 Fill me in!
 
